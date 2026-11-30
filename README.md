@@ -28,3 +28,6 @@ Para correrlo, hay que tener MySQL encendido. Desde la raíz del proyecto se pue
 mvn clean javafx:run
 
 La aplicación abre en la cartelera como invitado. La cuenta de administrador es admin@lumina.mx; la contraseña está en la configuración inicial (`sql/seed.sql`).
+
+El código sigue la misma estructura que [javafx_maven_demo](https://github.com/manelpz/javafx_maven_demo): el proyecto Maven vive en la carpeta `demo/`, el paquete es `com.example`, las vistas FXML están en `demo/src/main/resources/views/` y se cargan con `/views/...`, la base de datos se abre desde `com.example.repository.DBConnection` y el punto de entrada es `com.example.Main`.
+El diseño y diagramas UML siguen una estructura similar a [casoCinemex](https://github.com/anachiroo/casoCinemex.git): Se agregaron funciones extra que son detalladas en  `FUNCIONALIDADES.md`
